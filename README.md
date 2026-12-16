@@ -47,7 +47,6 @@ I enjoy simplifying complex infrastructure, automating routine operations and un
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=RGVanya&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RGVanya&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
 ## 🤝 Connect
