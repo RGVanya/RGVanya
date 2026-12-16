@@ -4,6 +4,19 @@
 
 I build reliable infrastructure and practical applications, from containerized services and monitoring stacks to cloud infrastructure and full-stack systems.
 
+## 👨‍💻 About me
+
+I am a DevOps engineer focused on turning applications into reliable, repeatable and observable systems.
+
+My work includes containerizing services with Docker, orchestrating workloads with Kubernetes, provisioning infrastructure with Terraform and automating server configuration with Ansible. I am especially interested in CI/CD pipelines, infrastructure as code, Linux administration, monitoring and making deployments predictable and maintainable.
+
+- **Infrastructure:** Linux, Docker, Kubernetes, Terraform, Ansible
+- **Automation:** GitHub Actions, CI/CD, configuration management, infrastructure as code
+- **Operations:** monitoring, logging, PostgreSQL high availability, production readiness
+- **Development:** C#, Java, JavaScript, TypeScript, Python and GraphQL
+
+I enjoy simplifying complex infrastructure, automating routine operations and understanding systems from the application code all the way to deployment and observability.
+
 ## 🚀 Featured projects
 
 | Project | Description | Stack |
